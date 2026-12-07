@@ -1,0 +1,28 @@
+ref;label;type;price_mad;unit;note
+ELEC-DIAG;Diagnostic + déplacement (Casablanca);service;100;forfait;Déduit du prix si travaux le jour même — main d'œuvre uniquement
+ELEC-PANNE;Recherche de panne / court-circuit;service;150;forfait;Selon complexité et nombre de points
+ELEC-PRISE;Remplacement prise / interrupteur;service;50;point;Main d'œuvre uniquement — matériel à part ou dans le devis
+ELEC-POINT;Nouveau point électrique (prise / lumière);service;120;point;Câble en goulotte ou encastré selon accord
+ELEC-SPOT;Spot LED encastré;service;60;spot;Perçage + pose + raccordement — à partir de 4 spots
+ELEC-LUSTRE;Lustre / applique / ventilateur plafond;service;100;pièce;100–200 DH selon poids et hauteur
+ELEC-RUBAN;Ruban LED caché (salon / meuble TV);service;80;mètre;Avec alimentation et commande
+ELEC-TABLEAU-ORG;Tableau électrique — organisation / disjoncteurs;service;400;forfait;Main d'œuvre — matériel selon nombre et type
+ELEC-TABLEAU-NEUF;Tableau électrique — rénovation complète;service;800;forfait;Après visite — devis détaillé obligatoire
+ELEC-DIFF;Disjoncteur différentiel;service;250;pièce;Recommandé pour chaque ancienne maison
+MDF-TV;Meuble TV sur mesure;service;2500;pièce;Selon longueur et finition — le plus demandé avec le salon
+MDF-HAB;Habillage mural MDF (panneaux / tasseaux);service;900;mètre linéaire;Derrière la TV ou entrée
+MDF-PLACARD;Placard chambre (portes battantes);service;2200;m²;Mélaminé — laqué plus cher
+MDF-DRESSING;Dressing sur mesure;service;2800;m²;Selon aménagement intérieur et accessoires
+MDF-BIBLIO;Bibliothèque / étagères;service;1800;pièce;Selon dimensions et nombre de cases
+MDF-ENTREE;Meuble d'entrée / meuble chaussures;service;1500;pièce;Petit produit — bon pour attirer de nouveaux clients
+MDF-BUREAU;Bureau / table de travail sur mesure;service;1600;pièce;
+MDF-TABLE;Table basse / tables gigognes;service;800;pièce;
+MDF-REPAR;Réparation / modification meuble existant;service;300;forfait;Portes, charnières ou finition
+PACK-ESSENTIEL;Pack Salon Essentiel;service;7900;forfait;Meuble TV sur mesure + 6 spots LED + prises cachées TV/appareils
+PACK-CONFORT;Pack Salon Confort ★ le plus demandé;service;14900;forfait;Meuble TV + habillage mural + LED caché + spots + tableau organisé + table basse
+PACK-PREMIUM;Pack Salon Premium — complet;service;24900;forfait;Salon complet : MDF + électricité + éclairage complet + placard/bibliothèque + finitions laqué
+DEPL-CASA;Déplacement — Casablanca;service;0;forfait;0–50 DH — gratuit si service > 500 DH
+DEPL-MOHAM;Déplacement — Mohammedia / Bouznika;service;100;forfait;
+DEPL-RABAT;Déplacement — Rabat / Salé / Témara / Skhirat;service;150;forfait;150–200 DH
+DEPL-JADIDA;Déplacement — Settat / El Jadida;service;150;forfait;150–200 DH — regrouper visite et travaux si possible
+DEPL-KENITRA;Déplacement — Kénitra / Khémisset;service;200;forfait;200–300 DH — gratuit pour chantiers > 10 000 DH

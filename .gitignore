@@ -1,0 +1,6 @@
+# Dolibarr secrets — never commit
+htdocs/conf/conf.php
+backups/
+*.sql
+.env
+htdocs/documents/
